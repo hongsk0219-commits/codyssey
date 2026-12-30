@@ -3,7 +3,7 @@
 순수 HTML, CSS, JavaScript로 만든 반응형 포트폴리오입니다.
 
 ## 배포 URL
-file:///C:/Users/hongs/Downloads/portfolio/index.html#contact
+(https://hongsk0219-commits.github.io/codyssey/week1.md/)
 
 ## 사용 기술
 HTML5(시맨틱 마크업), CSS3(변수, Flexbox, Grid, 미디어 쿼리), JavaScript(ES6+), GitHub REST API, GitHub Pages
