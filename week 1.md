@@ -8,13 +8,13 @@
 HTML5(시맨틱 마크업), CSS3(변수, Flexbox, Grid, 미디어 쿼리), JavaScript(ES6+), GitHub REST API, GitHub Pages
 
 ## 폴더 구조
-```
+week1/
+├── README.md
 ├── index.html
 ├── css/style.css
-├── js/config.js      # 이름, GitHub 아이디, Formspree 주소
-├── js/main.js        # 동작 로직
-└── images/
-```
+├── js/config.js
+├── js/main.js
+└── images/profile.svg
 
 ## 실행 방법
 1. VS Code에서 폴더를 열고 Live Server 확장을 설치합니다.
