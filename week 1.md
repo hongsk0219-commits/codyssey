@@ -83,33 +83,33 @@ React의 "상태가 바뀌면 다시 렌더링"과 같은 흐름을 직접 구�
 
 ##메인화면설정
 
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="HTML, CSS, JavaScript로 만든 개인 포트폴리오">
-  <title>Portfolio</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/config.js" defer></script>
-  <script src="js/main.js" defer></script>
-</head>
-<body>
-  <header class="header">
-    <nav class="nav container" aria-label="주 메뉴">
-      <a href="#hero" class="logo">Portfolio</a>
-      <ul class="nav-menu" id="nav-menu">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <div class="nav-actions">
-        <button type="button" class="icon-btn theme-toggle" aria-label="다크 모드 전환">🌙</button>
-        <button type="button" class="icon-btn hamburger" aria-label="메뉴 열기" aria-controls="nav-menu" aria-expanded="false">☰</button>
-      </div>
-    </nav>
-  </header>
+#<!DOCTYPE html>
+#<html lang="ko">
+#<head>
+#  <meta charset="UTF-8">
+#  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+#  <meta name="description" content="HTML, CSS, JavaScript로 만든 개인 포트폴리오">
+#  <title>Portfolio</title>
+#  <link rel="stylesheet" href="css/style.css">
+#  <script src="js/config.js" defer></script>
+#  <script src="js/main.js" defer></script>
+#</head>
+#<body>
+#  <header class="header">
+#    <nav class="nav container" aria-label="주 메뉴">
+#      <a href="#hero" class="logo">Portfolio</a>
+#      <ul class="nav-menu" id="nav-menu">
+#        <li><a href="#about">About</a></li>
+#        <li><a href="#skills">Skills</a></li>
+#        <li><a href="#projects">Projects</a></li>
+#        <li><a href="#contact">Contact</a></li>
+#      </ul>
+#      <div class="nav-actions">
+#        <button type="button" class="icon-btn theme-toggle" aria-label="다크 모드 전환">🌙</button>
+#        <button type="button" class="icon-btn hamburger" aria-label="메뉴 열기" aria-controls="nav-menu" aria-expanded="false">☰</button>
+#      </div>
+#    </nav>
+#  </header>
 
   <main>
     <section id="hero" class="hero container">
