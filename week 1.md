@@ -37,10 +37,10 @@ HTML5(시맨틱 마크업), CSS3(변수, Flexbox, Grid, 미디어 쿼리), JavaS
 | Intersection Observer threshold | 0.2 |
 
 ## 스크린샷
-| 데스크톱 | 모바일 | 다크 모드 |
+| 데스크톱 | 다크 모드 |
 |---|---|---|
 | ![데스크톱 화면](<img width="1468" height="712" alt="image" src="https://github.com/user-attachments/assets/c2746377-a623-46ad-8bfd-3ec3e92b7db0" />
-) | | ![다크 모드 화면](<img width="1402" height="751" alt="image" src="https://github.com/user-attachments/assets/2b55e1b1-0b8d-4987-8a0d-b0abd6eec18a" />
+) | ![다크 모드 화면](<img width="1402" height="751" alt="image" src="https://github.com/user-attachments/assets/2b55e1b1-0b8d-4987-8a0d-b0abd6eec18a" />
 ) |
 
 
